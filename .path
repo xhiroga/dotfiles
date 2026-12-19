@@ -23,7 +23,7 @@ case "${un}" in
     }
     ;;
   *)
-    abort "Unsupported system type '${un}'"
+    echo "Unsupported system type '${un}'" >&2
     ;;
 esac
 

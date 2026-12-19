@@ -12,7 +12,7 @@ nnoremap Q <Nop>
 command! Q q!
 command! BD bd!
 
-command! R source ~/vimrc/.vimrc
+command! R source ~/.vimrc
 
 """"""表示""""""
 syntax on

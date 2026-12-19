@@ -1,5 +1,9 @@
 # dotfiles
 
+> This repository is archived and no longer updated. The code is kept as a reference.
+>
+> このリポジトリは更新を終了しました。コードは参考として残しています。
+
 [hiroga](https://github.com/xhiroga)'s development environment.
 
 ## Prerequisites
